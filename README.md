@@ -229,7 +229,7 @@ api-security-testing/
 - [x] HTTP methods (GET, POST, PUT, PATCH, DELETE, OPTIONS)
 - [x] Status codes (1xx–5xx)
 - [x] REST resources, endpoints, and JSON
-- [ ] API vs website differences
+- [x] API vs website differences
 
 ### 02 — Tools Setup
 - [ ] Burp Suite Community — Proxy, Repeater, Intruder, Target scope
@@ -245,10 +245,10 @@ api-security-testing/
 - [ ] Basic Auth (Base64 is not encryption)
 - [ ] Session tokens and session fixation
 - [ ] Brute force and credential stuffing protection
-- [ ] Password reset and 2FA flaws
+- [X] Password reset and 2FA flaws
 
 ### 04 — Authorization ⭐
-- [ ] BOLA / IDOR — changing object IDs
+- [x] BOLA / IDOR — changing object IDs
 - [ ] BFLA — calling admin functions with a low-privilege token
 - [ ] BOPLA — mass assignment and excessive data exposure
 - [ ] Testing with two accounts (Autorize extension)
@@ -256,7 +256,7 @@ api-security-testing/
 ### 05 — Common Vulnerabilities
 - [x] SQL injection labs (PortSwigger, 6 solved)
 - [ ] SQL injection in JSON bodies and headers
-- [ ] XSS through API responses
+- [x] XSS through API responses
 - [ ] NoSQL injection
 - [ ] SSRF — internal addresses, blind SSRF
 - [ ] Rate limiting and 429 bypass
@@ -267,7 +267,7 @@ api-security-testing/
 - [ ] crAPI — all challenges
 - [ ] VAmPI — all challenges
 - [ ] DVGA — GraphQL challenges
-- [ ] PortSwigger API, access control, SSRF labs
+- [x] PortSwigger API, access control, SSRF labs
 
 ### 07 — Notes & Cheatsheets
 - [ ] OWASP API Top 10 (2023) summary
@@ -275,14 +275,14 @@ api-security-testing/
 - [ ] Bug bounty tips
 
 ### 08 — Resources
-- [ ] Course list (APIsec University, PortSwigger)
+- [x] Course list (APIsec University, PortSwigger)
 - [ ] Video playlists
 - [ ] Practice platform list
 
 ### 09 — Recon
 - [ ] Finding `/swagger`, `/api-docs`, `/openapi.json`
-- [ ] Old versions (`/v1/`, `/v2/`) and hidden paths
-- [ ] `ffuf`, `Kiterunner`, `Arjun`
+- [x] Old versions (`/v1/`, `/v2/`) and hidden paths
+- [x] `ffuf`, `Kiterunner`, `Arjun`
 - [ ] Reading JavaScript files for endpoints
 
 ### 10 — Advanced APIs
