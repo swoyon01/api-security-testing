@@ -29,7 +29,7 @@
 |---|---|
 | **Author** | Saber Hasan Swoyon |
 | **Background** | Software Engineering undergraduate |
-| **Goal** | Master API security → bug bounty → Application Security (AppSec) career |
+| **Goal** | Master API security → bug bounty → Application Security (AppSec) |
 | **Main portfolio** | [cybersecurity-labs](https://github.com/swoyon01/cybersecurity-labs) |
 | **Tech stack** | Python · Linux · Burp Suite · Postman · Docker |
 
