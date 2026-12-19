@@ -232,11 +232,11 @@ api-security-testing/
 - [x] API vs website differences
 
 ### 02 — Tools Setup
-- [ ] Burp Suite Community — Proxy, Repeater, Intruder, Target scope
-- [ ] Firefox + FoxyProxy
-- [ ] Postman — collections, environments, variables, tests
-- [ ] curl — headers, auth, JSON bodies
-- [ ] Docker — running crAPI and VAmPI
+- [x] Burp Suite Community — Proxy, Repeater, Intruder, Target scope
+- [x] Firefox + FoxyProxy
+- [x] Postman — collections, environments, variables, tests
+- [x] curl — headers, auth, JSON bodies
+- [x] Docker — running crAPI and VAmPI
 
 ### 03 — Authentication
 - [x] Authentication labs (PortSwigger, 4 solved)
@@ -270,7 +270,7 @@ api-security-testing/
 - [x] PortSwigger API, access control, SSRF labs
 
 ### 07 — Notes & Cheatsheets
-- [ ] OWASP API Top 10 (2023) summary
+- [x] OWASP API Top 10 (2023) summary
 - [ ] HTTP and status code cheatsheet
 - [ ] Bug bounty tips
 
